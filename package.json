@@ -1,0 +1,12 @@
+{
+  "name": "neon-craft-support",
+  "version": "1.0.0",
+  "description": "NEON CRAFT AI Support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
